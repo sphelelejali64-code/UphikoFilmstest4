@@ -1,0 +1,75 @@
+<!-- popup.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Special Offer!</title>
+<style>
+  /* Style for the modal background */
+  .modal {
+    display: block; /* Make sure it's visible when page loads */
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+  }
+
+  /* Style for the modal content box */
+  .modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+  }
+
+  /* Close button style */
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<h1>Welcome to the Special Offer!</h1>
+
+<!-- The Modal -->
+<div id="popUpAd" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <h2>Special Offer!</h2>
+    <p>Get 30% off on your purchase!</p>
+   <a href="discount.html"><button>Offer claimed</button></a>
+
+
+  </div>
+</div>
+
+<script>
+  // Close button event
+document.getElementById('closeBtn').onclick = function() {
+  document.getElementById('popUpAd').style.display = 'none';
+};
+
+// Optional: Close when clicking outside modal content
+window.onclick = function(event) {
+  if (event.target == document.getElementById('popUpAd')) {
+    document.getElementById('popUpAd').style.display = 'none';
+  }
+};
+</script>
+
+</body>
+</html>

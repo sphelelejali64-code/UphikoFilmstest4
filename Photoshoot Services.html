@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Other Services - Uphiko Films & Pictures</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header img {
+            height: 60px;
+            margin-right: 20px;
+        }
+
+        header h1 {
+            font-size: 1.8em;
+            font-weight: 600;
+            color: #222;
+        }
+
+        /* Back Button Container (moved to bottom) */
+        .bottom-back-button {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Main styles continue... */
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #222;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        /* Introduction */
+        #intro {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        #intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        #intro p {
+            font-size: 1.2em;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #555;
+        }
+
+        /* Services list */
+        #services ul {
+            list-style: disc inside;
+            font-size: 1.1em;
+            padding-left: 20px;
+        }
+
+        /* Packages */
+        #packages {
+            background-color: #fff;
+            padding: 30px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        #packages h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .package-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .package {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            flex: 1 1 250px;
+            max-width: 300px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .package:hover {
+            transform: translateY(-5px);
+        }
+
+        .package h3 {
+            margin-bottom: 10px;
+            color: #007BFF;
+        }
+
+        /* Portfolio / Gallery */
+        #portfolio {
+            padding: 30px 20px;
+        }
+
+        #portfolio h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .gallery-grid img {
+            width: 200px;
+            height: auto;
+            border-radius: 4px;
+            transition: box-shadow 0.2s;
+        }
+
+        .gallery-grid img:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        /* Service Gallery */
+        #service-gallery h3 {
+            margin-top: 30px;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        /* Booking Form */
+        #booking {
+            background-color: #fff;
+            padding: 30px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        #booking h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        input, select {
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1em;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Contact */
+        #contact {
+            padding: 30px 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        #contact h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #contact p {
+            max-width: 600px;
+            margin: 10px auto;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #fff;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        /* Responsive adjustments */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+            header img {
+                margin-bottom: 10px;
+            }
+            .package {
+                max-width: 100%;
+            }
+        }
+
+
+
+        
+/* Modal styles */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 9999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80%;
+}
+
+.close {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #ccc;
+}
+
+
+ /* Add this CSS to change cursor on hover */
+    #portfolio .gallery-grid img {
+      cursor: pointer;
+    }
+
+
+</style>
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="img/lo.jpg" alt="Uphiko Logo" />
+        <h1>Uphiko Films & Pictures</h1>
+    </header>
+
+    <!-- Main content remains unchanged -->
+
+    <main>
+        <!-- Introduction Section -->
+        <section id="intro">
+            <h2>Welcome to Our Photoshoot Services</h2>
+            <p>Capture your special moments with our professional photoshoot packages tailored to your needs.</p>
+        </section>
+
+        <!-- Services Offered -->
+        <section id="services">
+            <h2>Our Photoshoot Services</h2>
+            <ul>
+                <li>Portrait Photography</li>
+                <li>Pre-Wedding & Engagement Shoots</li>
+                <li>Family & Group Photos</li>
+                <li>Event & Corporate Shoots</li>
+                <li>Fashion & Modeling Shoots</li>
+                <li>Creative & Conceptual Shoots</li>
+            </ul>
+        </section>
+
+        <!-- Packages -->
+        <section id="packages">
+            <h2>Photo Shoot Packages</h2>
+            <div class="package-container">
+                <div class="package">
+                    <h3>Basic Package</h3>
+                    <p>1-hour session, 10 edited photos, online gallery.</p>
+                    <p><strong>Price:</strong> $150</p>
+                </div>
+                <div class="package">
+                    <h3>Standard Package</h3>
+                    <p>2-hour session, 20 edited photos, prints included.</p>
+                    <p><strong>Price:</strong> $300</p>
+                </div>
+                <div class="package">
+                    <h3>Premium Package</h3>
+                    <p>4-hour session, 40 edited photos, album & prints.</p>
+                    <p><strong>Price:</strong> $600</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Gallery -->
+        <section id="portfolio">
+            <h2>Our Portfolio</h2>
+            <div class="gallery-grid">
+                <img src="img/sa1.jpg" alt="Sample Photo 1" />
+                <img src="img/sa2.jpg" alt="Sample Photo 2" />
+                <img src="img/sa3.jpg" alt="Sample Photo 3" />
+                <img src="img/sa4.jpg" alt="Sample Photo 4" />
+            </div>
+        </section>
+
+<!-- Fullscreen image modal -->
+<div id="imageModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="fullImage" />
+</div>
+
+
+
+
+        <!-- Gallery for Services -->
+        <section id="service-gallery">
+            <!-- Portrait Photography -->
+            <h3>Portrait Photography</h3>
+            <div class="gallery-grid">
+                <img src="portrait1.jpg" alt="Portrait 1" />
+                <img src="portrait2.jpg" alt="Portrait 2" />
+                <img src="portrait3.jpg" alt="Portrait 3" />
+            </div>
+
+            <!-- Pre-Wedding & Engagement Shoots -->
+            <h3>Pre-Wedding & Engagement Shoots</h3>
+            <div class="gallery-grid">
+                <img src="wedding1.jpg" alt="Pre-Wedding 1" />
+                <img src="wedding2.jpg" alt="Pre-Wedding 2" />
+            </div>
+
+            <!-- Family & Group Photos -->
+            <h3>Family & Group Photos</h3>
+            <div class="gallery-grid">
+                <img src="family1.jpg" alt="Family Photo 1" />
+                <img src="family2.jpg" alt="Family Photo 2" />
+            </div>
+
+            <!-- Event & Corporate Shoots -->
+            <h3>Event & Corporate Shoots</h3>
+            <div class="gallery-grid">
+                <img src="event1.jpg" alt="Event 1" />
+                <img src="event2.jpg" alt="Event 2" />
+            </div>
+
+            <!-- Fashion & Modeling Shoots -->
+            <h3>Fashion & Modeling Shoots</h3>
+            <div class="gallery-grid">
+                <img src="fashion1.jpg" alt="Fashion 1" />
+                <img src="fashion2.jpg" alt="Fashion 2" />
+            </div>
+
+            <!-- Creative & Conceptual Shoots -->
+            <h3>Creative & Conceptual Shoots</h3>
+            <div class="gallery-grid">
+                <img src="creative1.jpg" alt="Creative 1" />
+                <img src="creative2.jpg" alt="Creative 2" />
+            </div>
+        </section>
+
+        <!-- Booking / Inquiry -->
+        <section id="booking">
+            <h2>Book Your Photoshoot</h2>
+          <form action="https://formsubmit.co/sphelelejali64@gmail.com" method="POST">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="service">Type of Photoshoot:</label>
+    <select id="service" name="service" required>
+        <option value="">Select a Service</option>
+        <option value="portrait">Portrait</option>
+        <option value="wedding">Wedding/Pre-Wedding</option>
+        <option value="family">Family/Group</option>
+        <option value="event">Event</option>
+        <option value="fashion">Fashion/Modeling</option>
+    </select>
+
+    <label for="date">Preferred Date:</label>
+    <input type="date" id="date" name="date" required />
+
+    <button type="submit">Send Inquiry</button>
+</form>
+        </section>
+
+        <!-- Contact Information -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> 123 Photography Lane, City, Country</p>
+            <p><strong>Phone:</strong> +123 456 7890</p>
+            <p><strong>Email:</strong> info@uphikofilms.com</p>
+            <p><strong>Follow us:</strong> 
+                <a href="#">Instagram</a> | 
+                <a href="#">Facebook</a> | 
+                <a href="#">Twitter</a>
+            </p>
+        </section>
+    </main>
+
+   <!-- Bottom Back Button -->
+<div class="bottom-back-button">
+    <a href="index.html" style="text-decoration: none;">
+        <button style="padding: 10px 20px; font-size: 1em; cursor: pointer;">Back</button>
+    </a>
+</div>
+
+
+
+<script>
+  // Get modal elements
+  const modal = document.getElementById('imageModal');
+  const modalImg = document.getElementById('fullImage');
+  const spanClose = document.getElementsByClassName('close')[0];
+
+  // Attach click event to each gallery image
+  document.querySelectorAll('.gallery-grid img').forEach((img) => {
+    img.addEventListener('click', () => {
+      modal.style.display = 'block';
+      modalImg.src = img.src;
+    });
+  });
+
+  // Close modal when clicking on (x)
+  spanClose.onclick = () => {
+    modal.style.display = 'none';
+  };
+
+  // Close modal when clicking outside the image
+  window.onclick = (event) => {
+    if (event.target == modal) {
+      modal.style.display = 'none';
+    }
+  };
+</script>
+
+
+
+    <footer>
+        <p>&copy; 2023 Uphiko Films & Pictures. All rights reserved.</p>
+    </footer>
+</body>
+</html>

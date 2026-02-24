@@ -1,0 +1,406 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header styles */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header img {
+  height: 60px;
+  margin-right: 20px;
+}
+
+header h1 {
+  font-size: 1.8em;
+}
+
+
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 0.5em;
+  background-color: #333;
+  color: #fff;
+  transition: transform 0.2s ease-in-out;
+}
+
+header img {
+  margin-right: 1em;
+}
+
+header h1 {
+  font-size: 1.5em;
+}
+
+header:hover {
+  animation: bounce 0.4s ease-out;
+}
+
+@keyframes bounce {
+  0%, 50%, 100% {
+    transform: scale(1);
+  }
+  20%, 40% {
+    transform: scale(1.1);
+  }
+  60% {
+    transform: scale(1.2);
+  }
+  80% {
+    transform: scale(1.1);
+  }
+}
+
+
+
+/* Main content styles */
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: #fff;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: inside disc;
+  margin-bottom: 15px;
+}
+
+/* Button styles */
+a button {
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s;
+}
+
+a button:hover {
+  background-color: #3498db;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1em;
+  width: 100%;
+  resize: vertical;
+}
+
+input[type="submit"] {
+  background-color: #27ae60;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #2ecc71;
+}
+
+/* Footer styles */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* Responsive adjustments */
+@media(max-width: 768px){
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header img {
+    margin-bottom: 10px;
+  }
+}
+  
+
+
+/* Slider container styles */
+#category-slider {
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-track {
+  display: flex;
+  width: calc(200%); /* For seamless looping, duplicate content */
+  animation: slide 20s linear infinite;
+}
+
+.slides {
+  display: flex;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: 120px; /* Width of the frame */
+  height: 120px; /* Height of the frame */
+  margin-right: 20px; /* Space between frames */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style for the circular frame */
+.image-frame {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #ccc; /* Optional: border around the circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The images inside the frame */
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Animation for sliding */
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* Style for the images inside the frame */
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.slide-img:hover {
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Wrapper for slider images with flex layout */
+.slider-wrapper {
+  display: flex;
+  width: calc(100% * 10); /* Assuming 10 images */
+  animation: slideShow 20s linear infinite;
+}
+
+/* Style each image for consistency and fit */
+.slider-wrapper img {
+  width: 10%; /* Each image takes up 10% of the wrapper */
+  height: 100%; /* Ensure images fill the container height */
+  object-fit: cover; /* Maintain aspect ratio and crop if needed */
+  border-radius: 8px; /* Slight rounding for images */
+  transition: transform 0.3s ease; /* Smooth scaling if needed on hover */
+}
+
+/* Optional: add hover effect on images for interactivity */
+.slider-wrapper img:hover {
+  transform: scale(1.05);
+}
+
+/* Keyframes for sliding animation */
+@keyframes slideShow {
+  0% { transform: translateX(0); }
+  8.33% { transform: translateX(0); }
+  10% { transform: translateX(-10%); }
+  18.33% { transform: translateX(-10%); }
+  20% { transform: translateX(-20%); }
+  28.33% { transform: translateX(-20%); }
+  30% { transform: translateX(-30%); }
+  38.33% { transform: translateX(-30%); }
+  40% { transform: translateX(-40%); }
+  48.33% { transform: translateX(-40%); }
+  50% { transform: translateX(-50%); }
+  58.33% { transform: translateX(-50%); }
+  60% { transform: translateX(-60%); }
+  68.33% { transform: translateX(-60%); }
+  70% { transform: translateX(-70%); }
+  78.33% { transform: translateX(-70%); }
+  80% { transform: translateX(-80%); }
+  88.33% { transform: translateX(-80%); }
+  90% { transform: translateX(-90%); }
+  98.33% { transform: translateX(-90%); }
+  100% { transform: translateX(0); }
+}
+
+/* Optional: Add responsiveness for smaller screens */
+@media (max-width: 600px) {
+  #image-slider {
+    padding: 10px;
+  }
+  footer .social-media {
+    gap: 10px;
+  }
+  footer .social-media a {
+    font-size: 1.2em;
+  }
+  .slider-container {
+    height: 200px; /* Adjust for smaller screens */
+  }
+}
+
+
+
+
+  .zoom-image {
+    transition: transform 0.3s;
+    cursor: pointer;
+  }
+  .zoom-image:hover {
+    transform: scale(1.2);
+  }
+
+
+
+.rotating-section {
+    width: 100px; /* Small size */
+    height: 100px;
+    border: 1px solid black;
+    position: relative;
+    display: inline-block;
+    transition: transform 0.5s;
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+.rotating-section img {
+    width: 100%; /* Make image fit the container */
+    height: 100%;
+    display: block;
+}
+
+.rotating-section:hover {
+    transform: rotate(360deg);
+}
+
+/* Add this to your CSS */
+.zoomed {
+    position: fixed; /* Make it overlay the page */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(2); /* Enlarge */
+    z-index: 1000;
+    cursor: zoom-out; /* Change cursor when zoomed in */
+    transition: transform 0.3s ease;
+}
+
+
+
+
+
+/* Make the image enlarge when zoomed */
+.zoomed {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(2); /* Enlarge the image */
+  z-index: 1000;
+  cursor: zoom-out; /* Change cursor to indicate zoom out option */
+  transition: transform 0.3s ease;
+}
+
+/* Optional: dark overlay background when zoomed in */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
